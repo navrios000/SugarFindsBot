@@ -4,7 +4,7 @@ URL = "https://www.sugargoo.com/products?productLink=https%253A%252F%252Fweidian
 
 with sync_playwright() as p:
     browser = p.chromium.launch(headless=False)
-
+ 
     context = browser.new_context(
         viewport={"width": 1440, "height": 900},
         locale="en-US",
