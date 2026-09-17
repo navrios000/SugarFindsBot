@@ -3,7 +3,7 @@ import asyncio
 from product_processor.platform_1688 import fetch
 
 
-URL = "PEGA_AQUI_UN_ENLACE_DE_1688"
+URL = "PEGA_AQUI_UN_ENLACE_DE_1688" 
 
 
 async def main():
